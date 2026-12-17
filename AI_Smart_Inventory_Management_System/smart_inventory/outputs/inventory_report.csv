@@ -1,0 +1,9 @@
+product_id,product_name,current_stock,avg_daily_forecast,days_of_cover,safety_stock,reorder_point,eoq,status,recommended_order_qty,forecast_mae
+P001,Rice 5kg,280,50.1,5.6,32,283,713,REORDER,715,5.93
+P002,Cooking Oil 1L,165,68.5,2.4,33,314,1021,REORDER,1170,6.89
+P003,Sugar 1kg,480,71.4,6.7,36,266,1702,OK,0,7.29
+P004,Tea 250g,90,37.3,2.4,27,243,847,REORDER,999,4.5
+P005,Biscuits Pack,320,99.4,3.2,34,243,4259,OK,0,7.91
+P006,Shampoo 200ml,150,31.0,4.8,25,241,636,REORDER,726,4.63
+P007,Soap Bar,560,87.7,6.4,37,302,2311,OK,0,7.92
+P008,Notebook,40,27.1,1.5,26,240,1190,REORDER,1390,4.44

@@ -1,0 +1,9 @@
+product_id,product_name,current_stock,lead_time_days,unit_cost,ordering_cost,holding_cost_rate
+P001,Rice 5kg,280,5,180,500,0.2
+P002,Cooking Oil 1L,165,4,120,500,0.2
+P003,Sugar 1kg,480,3,45,500,0.2
+P004,Tea 250g,90,6,95,500,0.2
+P005,Biscuits Pack,320,2,10,500,0.2
+P006,Shampoo 200ml,150,7,140,500,0.2
+P007,Soap Bar,560,3,30,500,0.2
+P008,Notebook,40,8,35,500,0.2
